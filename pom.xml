@@ -16,7 +16,7 @@
         <frontend.maven.plugin.version>2.0.2</frontend.maven.plugin.version>
         <nodejs.version>v24.22.0</nodejs.version>
         <jersey-feature.version>1.9.12</jersey-feature.version>
-        <bang-servlet.version>4.0.0</bang-servlet.version>
+        <bang-servlet.version>5.0.0</bang-servlet.version>
         <osgi-service-adapters.version>1.2.0</osgi-service-adapters.version>
         <junit.jupiter.version>6.1.3</junit.jupiter.version>
         <assertj.version>3.27.7</assertj.version>
