@@ -302,7 +302,6 @@
                     <instructions>
                         <Bundle-SymbolicName>${Bundle-SymbolicName}</Bundle-SymbolicName>
                         <Import-Package>
-                            org.osgi.service.servlet.context;version="[2,3)",
                             *
                         </Import-Package>
                         <Export-Package>!*</Export-Package>
